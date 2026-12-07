@@ -119,6 +119,11 @@
           "bundle_background_color": "#000001",
           "css_customization": "--meety-block-button-border-radius: 10px;\n--meety-block-button-width: 100%;\n--meety-block-button-height: 48px;\n--meety-block-button-margin: 0px 0px 0px 0px;\n--meety-block-button-schedule-border-color:#000001;\n--meety-block-button-schedule-border-width: 0px;\n--meety-block-button-subs-book-border-color:#000001;\n--meety-block-button-subs-book-border-width: 0px;"
         }
+      },
+      "10072545402559894997": {
+        "type": "shopify://apps/image-translate-easy/blocks/image-swapper/019b1a70-a299-727e-9cf1-0670c9110ad1",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
